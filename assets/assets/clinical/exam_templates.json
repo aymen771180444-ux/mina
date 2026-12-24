@@ -1,0 +1,1258 @@
+{
+ "reviewed": false,
+ "templates": [
+  {
+   "id": "general",
+   "specialty": "general",
+   "ar": "فحص عام",
+   "en": "General examination",
+   "f": [
+    {
+     "k": "complaint",
+     "t": "text",
+     "ar": "الشكوى الرئيسية",
+     "en": "Chief complaint",
+     "r": true
+    },
+    {
+     "k": "extraoral",
+     "t": "multi",
+     "ar": "الفحص خارج الفم",
+     "en": "Extraoral",
+     "o": [
+      [
+       "طبيعي",
+       "Normal"
+      ],
+      [
+       "تورم",
+       "Swelling"
+      ],
+      [
+       "عدم تناظر",
+       "Asymmetry"
+      ],
+      [
+       "عقد لمفاوية محسوسة",
+       "Palpable lymph nodes"
+      ],
+      [
+       "ألم بالمفصل الفكي",
+       "TMJ pain"
+      ]
+     ],
+     "r": true
+    },
+    {
+     "k": "soft",
+     "t": "multi",
+     "ar": "الأنسجة الرخوة",
+     "en": "Soft tissues",
+     "o": [
+      [
+       "طبيعية",
+       "Normal"
+      ],
+      [
+       "تقرح",
+       "Ulcer"
+      ],
+      [
+       "بقعة بيضاء",
+       "White lesion"
+      ],
+      [
+       "بقعة حمراء",
+       "Red lesion"
+      ],
+      [
+       "كتلة",
+       "Mass"
+      ]
+     ],
+     "r": true
+    },
+    {
+     "k": "hygiene",
+     "t": "choice",
+     "ar": "نظافة الفم",
+     "en": "Oral hygiene",
+     "o": [
+      [
+       "جيدة",
+       "Good"
+      ],
+      [
+       "مقبولة",
+       "Fair"
+      ],
+      [
+       "ضعيفة",
+       "Poor"
+      ]
+     ],
+     "r": true
+    },
+    {
+     "k": "calculus",
+     "t": "choice",
+     "ar": "الجير",
+     "en": "Calculus",
+     "o": [
+      [
+       "لا يوجد",
+       "None"
+      ],
+      [
+       "ضعيف",
+       "Mild"
+      ],
+      [
+       "متوسط",
+       "Moderate"
+      ],
+      [
+       "شديد",
+       "Severe"
+      ]
+     ]
+    },
+    {
+     "k": "gingiva",
+     "t": "choice",
+     "ar": "حالة اللثة",
+     "en": "Gingiva",
+     "o": [
+      [
+       "سليمة",
+       "Healthy"
+      ],
+      [
+       "التهاب موضعي",
+       "Localised inflammation"
+      ],
+      [
+       "التهاب عام",
+       "Generalised inflammation"
+      ]
+     ]
+    },
+    {
+     "k": "other",
+     "t": "text",
+     "ar": "ملاحظات أخرى",
+     "en": "Other findings"
+    }
+   ]
+  },
+  {
+   "id": "restorative",
+   "specialty": "restorative",
+   "ar": "فحص ترميمي وتجميلي",
+   "en": "Restorative examination",
+   "f": [
+    {
+     "k": "complaint",
+     "t": "text",
+     "ar": "الشكوى الرئيسية",
+     "en": "Chief complaint",
+     "r": true
+    },
+    {
+     "k": "depth",
+     "t": "choice",
+     "ar": "عمق النخر",
+     "en": "Caries depth",
+     "o": [
+      [
+       "مينا",
+       "Enamel"
+      ],
+      [
+       "عاج سطحي",
+       "Shallow dentine"
+      ],
+      [
+       "عاج عميق",
+       "Deep dentine"
+      ],
+      [
+       "قريب من اللب",
+       "Near pulp"
+      ]
+     ],
+     "r": true
+    },
+    {
+     "k": "vitality",
+     "t": "choice",
+     "ar": "استجابة اللب للبرودة",
+     "en": "Pulp response to cold",
+     "o": [
+      [
+       "طبيعية",
+       "Normal"
+      ],
+      [
+       "مؤقتة زائدة",
+       "Exaggerated, brief"
+      ],
+      [
+       "مستمرة",
+       "Lingering"
+      ],
+      [
+       "لا استجابة",
+       "No response"
+      ]
+     ],
+     "r": true
+    },
+    {
+     "k": "shade",
+     "t": "text",
+     "ar": "لون السن",
+     "en": "Tooth shade"
+    },
+    {
+     "k": "bruxism",
+     "t": "yesno",
+     "ar": "صرير الأسنان",
+     "en": "Bruxism"
+    },
+    {
+     "k": "contact",
+     "t": "choice",
+     "ar": "نقاط التماس",
+     "en": "Contacts",
+     "o": [
+      [
+       "سليمة",
+       "Intact"
+      ],
+      [
+       "مفتوحة",
+       "Open"
+      ],
+      [
+       "انحشار طعام",
+       "Food impaction"
+      ]
+     ]
+    },
+    {
+     "k": "other",
+     "t": "text",
+     "ar": "ملاحظات أخرى",
+     "en": "Other findings"
+    }
+   ]
+  },
+  {
+   "id": "endo",
+   "specialty": "endo",
+   "ar": "فحص لبي",
+   "en": "Endodontic examination",
+   "f": [
+    {
+     "k": "complaint",
+     "t": "text",
+     "ar": "الشكوى الرئيسية",
+     "en": "Chief complaint",
+     "r": true
+    },
+    {
+     "k": "pain",
+     "t": "number",
+     "ar": "شدة الألم من 0 إلى 10",
+     "en": "Pain, 0 to 10",
+     "r": true
+    },
+    {
+     "k": "cold",
+     "t": "choice",
+     "ar": "اختبار البرودة",
+     "en": "Cold test",
+     "o": [
+      [
+       "طبيعي",
+       "Normal"
+      ],
+      [
+       "زائد ومؤقت",
+       "Exaggerated, brief"
+      ],
+      [
+       "زائد ومستمر",
+       "Lingering"
+      ],
+      [
+       "لا استجابة",
+       "No response"
+      ]
+     ],
+     "r": true
+    },
+    {
+     "k": "percussion",
+     "t": "choice",
+     "ar": "القرع",
+     "en": "Percussion",
+     "o": [
+      [
+       "غير مؤلم",
+       "Not tender"
+      ],
+      [
+       "مؤلم",
+       "Tender"
+      ]
+     ],
+     "r": true
+    },
+    {
+     "k": "palpation",
+     "t": "choice",
+     "ar": "الجس",
+     "en": "Palpation",
+     "o": [
+      [
+       "غير مؤلم",
+       "Not tender"
+      ],
+      [
+       "مؤلم",
+       "Tender"
+      ]
+     ],
+     "r": true
+    },
+    {
+     "k": "mobility",
+     "t": "choice",
+     "ar": "الحركة",
+     "en": "Mobility",
+     "o": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "درجة 1",
+       "Grade 1"
+      ],
+      [
+       "درجة 2",
+       "Grade 2"
+      ],
+      [
+       "درجة 3",
+       "Grade 3"
+      ]
+     ]
+    },
+    {
+     "k": "sinus",
+     "t": "yesno",
+     "ar": "ناسور",
+     "en": "Sinus tract"
+    },
+    {
+     "k": "swelling",
+     "t": "yesno",
+     "ar": "تورم",
+     "en": "Swelling"
+    },
+    {
+     "k": "periapical",
+     "t": "choice",
+     "ar": "المنطقة حول الذروة في الأشعة",
+     "en": "Periapical radiograph",
+     "o": [
+      [
+       "طبيعية",
+       "Normal"
+      ],
+      [
+       "اتساع الرباط",
+       "Widened ligament space"
+      ],
+      [
+       "شفوفية",
+       "Radiolucency"
+      ],
+      [
+       "ظلالية",
+       "Radiopacity"
+      ]
+     ]
+    },
+    {
+     "k": "other",
+     "t": "text",
+     "ar": "ملاحظات أخرى",
+     "en": "Other findings"
+    }
+   ]
+  },
+  {
+   "id": "perio",
+   "specialty": "perio",
+   "ar": "فحص لثوي",
+   "en": "Periodontal examination",
+   "f": [
+    {
+     "k": "pocket",
+     "t": "number",
+     "ar": "أعمق جيب",
+     "en": "Deepest pocket",
+     "unit": "mm",
+     "r": true
+    },
+    {
+     "k": "bop",
+     "t": "number",
+     "ar": "النزف عند السبر",
+     "en": "Bleeding on probing",
+     "unit": "%",
+     "r": true
+    },
+    {
+     "k": "plaque",
+     "t": "number",
+     "ar": "مؤشر اللويحة",
+     "en": "Plaque score",
+     "unit": "%"
+    },
+    {
+     "k": "recession",
+     "t": "number",
+     "ar": "أكبر انحسار",
+     "en": "Greatest recession",
+     "unit": "mm"
+    },
+    {
+     "k": "mobility",
+     "t": "choice",
+     "ar": "أعلى درجة حركة",
+     "en": "Highest mobility",
+     "o": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "درجة 1",
+       "Grade 1"
+      ],
+      [
+       "درجة 2",
+       "Grade 2"
+      ],
+      [
+       "درجة 3",
+       "Grade 3"
+      ]
+     ]
+    },
+    {
+     "k": "furcation",
+     "t": "choice",
+     "ar": "إصابة مفترق الجذور",
+     "en": "Furcation",
+     "o": [
+      [
+       "لا يوجد",
+       "None"
+      ],
+      [
+       "درجة 1",
+       "Grade 1"
+      ],
+      [
+       "درجة 2",
+       "Grade 2"
+      ],
+      [
+       "درجة 3",
+       "Grade 3"
+      ]
+     ]
+    },
+    {
+     "k": "boneloss",
+     "t": "choice",
+     "ar": "فقد العظم في الأشعة",
+     "en": "Radiographic bone loss",
+     "o": [
+      [
+       "لا يوجد",
+       "None"
+      ],
+      [
+       "أفقي",
+       "Horizontal"
+      ],
+      [
+       "عمودي",
+       "Vertical"
+      ],
+      [
+       "مختلط",
+       "Mixed"
+      ]
+     ]
+    },
+    {
+     "k": "smoking",
+     "t": "yesno",
+     "ar": "مدخن",
+     "en": "Smoker"
+    },
+    {
+     "k": "other",
+     "t": "text",
+     "ar": "ملاحظات أخرى",
+     "en": "Other findings"
+    }
+   ]
+  },
+  {
+   "id": "prostho",
+   "specialty": "prostho",
+   "ar": "فحص التركيبات",
+   "en": "Prosthodontic examination",
+   "f": [
+    {
+     "k": "complaint",
+     "t": "text",
+     "ar": "الشكوى الرئيسية",
+     "en": "Chief complaint",
+     "r": true
+    },
+    {
+     "k": "missing",
+     "t": "text",
+     "ar": "الأسنان المفقودة",
+     "en": "Missing teeth",
+     "r": true
+    },
+    {
+     "k": "abutments",
+     "t": "choice",
+     "ar": "حالة الدعامات",
+     "en": "Abutments",
+     "o": [
+      [
+       "جيدة",
+       "Good"
+      ],
+      [
+       "مقبولة",
+       "Fair"
+      ],
+      [
+       "ضعيفة",
+       "Poor"
+      ]
+     ]
+    },
+    {
+     "k": "ridge",
+     "t": "choice",
+     "ar": "السنخ المتبقي",
+     "en": "Residual ridge",
+     "o": [
+      [
+       "جيد",
+       "Good"
+      ],
+      [
+       "امتصاص متوسط",
+       "Moderate resorption"
+      ],
+      [
+       "امتصاص شديد",
+       "Severe resorption"
+      ]
+     ]
+    },
+    {
+     "k": "occlusion",
+     "t": "choice",
+     "ar": "الإطباق",
+     "en": "Occlusion",
+     "o": [
+      [
+       "مستقر",
+       "Stable"
+      ],
+      [
+       "غير مستقر",
+       "Unstable"
+      ]
+     ]
+    },
+    {
+     "k": "space",
+     "t": "choice",
+     "ar": "المسافة بين الفكين",
+     "en": "Interarch space",
+     "o": [
+      [
+       "كافية",
+       "Adequate"
+      ],
+      [
+       "محدودة",
+       "Limited"
+      ]
+     ]
+    },
+    {
+     "k": "current",
+     "t": "text",
+     "ar": "التركيبات الحالية",
+     "en": "Existing prostheses"
+    },
+    {
+     "k": "other",
+     "t": "text",
+     "ar": "ملاحظات أخرى",
+     "en": "Other findings"
+    }
+   ]
+  },
+  {
+   "id": "ortho",
+   "specialty": "ortho",
+   "ar": "فحص تقويمي",
+   "en": "Orthodontic examination",
+   "f": [
+    {
+     "k": "complaint",
+     "t": "text",
+     "ar": "الشكوى الرئيسية",
+     "en": "Chief complaint",
+     "r": true
+    },
+    {
+     "k": "profile",
+     "t": "choice",
+     "ar": "المظهر الجانبي",
+     "en": "Profile",
+     "o": [
+      [
+       "مستقيم",
+       "Straight"
+      ],
+      [
+       "محدب",
+       "Convex"
+      ],
+      [
+       "مقعر",
+       "Concave"
+      ]
+     ],
+     "r": true
+    },
+    {
+     "k": "molarR",
+     "t": "choice",
+     "ar": "علاقة الأرحاء اليمنى",
+     "en": "Right molar relation",
+     "o": [
+      [
+       "صنف أول",
+       "Class I"
+      ],
+      [
+       "صنف ثانٍ",
+       "Class II"
+      ],
+      [
+       "صنف ثالث",
+       "Class III"
+      ]
+     ],
+     "r": true
+    },
+    {
+     "k": "molarL",
+     "t": "choice",
+     "ar": "علاقة الأرحاء اليسرى",
+     "en": "Left molar relation",
+     "o": [
+      [
+       "صنف أول",
+       "Class I"
+      ],
+      [
+       "صنف ثانٍ",
+       "Class II"
+      ],
+      [
+       "صنف ثالث",
+       "Class III"
+      ]
+     ],
+     "r": true
+    },
+    {
+     "k": "overjet",
+     "t": "number",
+     "ar": "البروز الأفقي Overjet",
+     "en": "Overjet",
+     "unit": "mm",
+     "r": true
+    },
+    {
+     "k": "overbite",
+     "t": "number",
+     "ar": "التراكب العمودي Overbite",
+     "en": "Overbite",
+     "unit": "mm",
+     "r": true
+    },
+    {
+     "k": "crowdU",
+     "t": "number",
+     "ar": "الازدحام العلوي",
+     "en": "Upper crowding",
+     "unit": "mm"
+    },
+    {
+     "k": "crowdL",
+     "t": "number",
+     "ar": "الازدحام السفلي",
+     "en": "Lower crowding",
+     "unit": "mm"
+    },
+    {
+     "k": "archU",
+     "t": "number",
+     "ar": "عرض القوس العلوي",
+     "en": "Upper arch width",
+     "unit": "mm"
+    },
+    {
+     "k": "archL",
+     "t": "number",
+     "ar": "عرض القوس السفلي",
+     "en": "Lower arch width",
+     "unit": "mm"
+    },
+    {
+     "k": "crossbite",
+     "t": "multi",
+     "ar": "العضة المعكوسة",
+     "en": "Crossbite",
+     "o": [
+      [
+       "لا يوجد",
+       "None"
+      ],
+      [
+       "أمامية",
+       "Anterior"
+      ],
+      [
+       "خلفية يمنى",
+       "Right posterior"
+      ],
+      [
+       "خلفية يسرى",
+       "Left posterior"
+      ]
+     ]
+    },
+    {
+     "k": "midline",
+     "t": "choice",
+     "ar": "الخط المتوسط",
+     "en": "Midline",
+     "o": [
+      [
+       "منطبق",
+       "Coincident"
+      ],
+      [
+       "منحرف يمينًا",
+       "Shifted right"
+      ],
+      [
+       "منحرف يسارًا",
+       "Shifted left"
+      ]
+     ]
+    },
+    {
+     "k": "other",
+     "t": "text",
+     "ar": "ملاحظات أخرى",
+     "en": "Other findings"
+    }
+   ]
+  },
+  {
+   "id": "surgery",
+   "specialty": "surgery",
+   "ar": "فحص جراحي",
+   "en": "Surgical examination",
+   "f": [
+    {
+     "k": "complaint",
+     "t": "text",
+     "ar": "الشكوى الرئيسية",
+     "en": "Chief complaint",
+     "r": true
+    },
+    {
+     "k": "opening",
+     "t": "number",
+     "ar": "فتحة الفم",
+     "en": "Mouth opening",
+     "unit": "mm",
+     "r": true
+    },
+    {
+     "k": "impaction",
+     "t": "choice",
+     "ar": "الانطمار",
+     "en": "Impaction",
+     "o": [
+      [
+       "لا يوجد",
+       "None"
+      ],
+      [
+       "نسيج رخو",
+       "Soft tissue"
+      ],
+      [
+       "عظمي جزئي",
+       "Partial bony"
+      ],
+      [
+       "عظمي كامل",
+       "Full bony"
+      ]
+     ]
+    },
+    {
+     "k": "nerve",
+     "t": "choice",
+     "ar": "القرب من العصب السنخي السفلي",
+     "en": "Relation to inferior alveolar nerve",
+     "o": [
+      [
+       "بعيد",
+       "Distant"
+      ],
+      [
+       "قريب",
+       "Close"
+      ],
+      [
+       "متداخل",
+       "Overlapping"
+      ]
+     ]
+    },
+    {
+     "k": "infection",
+     "t": "yesno",
+     "ar": "عدوى نشطة",
+     "en": "Active infection",
+     "r": true
+    },
+    {
+     "k": "blood",
+     "t": "choice",
+     "ar": "اضطراب نزف معروف",
+     "en": "Known bleeding disorder",
+     "o": [
+      [
+       "لا",
+       "No"
+      ],
+      [
+       "نعم",
+       "Yes"
+      ],
+      [
+       "يتناول مميعات",
+       "On anticoagulants"
+      ]
+     ],
+     "r": true
+    },
+    {
+     "k": "other",
+     "t": "text",
+     "ar": "ملاحظات أخرى",
+     "en": "Other findings"
+    }
+   ]
+  },
+  {
+   "id": "implant",
+   "specialty": "implant",
+   "ar": "فحص الزراعة",
+   "en": "Implant examination",
+   "f": [
+    {
+     "k": "site",
+     "t": "text",
+     "ar": "موقع الزرع",
+     "en": "Implant site",
+     "r": true
+    },
+    {
+     "k": "height",
+     "t": "number",
+     "ar": "ارتفاع العظم المتاح",
+     "en": "Available bone height",
+     "unit": "mm",
+     "r": true
+    },
+    {
+     "k": "width",
+     "t": "number",
+     "ar": "عرض العظم المتاح",
+     "en": "Available bone width",
+     "unit": "mm",
+     "r": true
+    },
+    {
+     "k": "gum",
+     "t": "choice",
+     "ar": "نمط اللثة",
+     "en": "Gingival biotype",
+     "o": [
+      [
+       "رقيقة",
+       "Thin"
+      ],
+      [
+       "متوسطة",
+       "Medium"
+      ],
+      [
+       "سميكة",
+       "Thick"
+      ]
+     ]
+    },
+    {
+     "k": "keratinized",
+     "t": "number",
+     "ar": "اللثة المتقرنة",
+     "en": "Keratinised tissue",
+     "unit": "mm"
+    },
+    {
+     "k": "smile",
+     "t": "choice",
+     "ar": "خط الابتسامة",
+     "en": "Smile line",
+     "o": [
+      [
+       "منخفض",
+       "Low"
+      ],
+      [
+       "متوسط",
+       "Medium"
+      ],
+      [
+       "مرتفع",
+       "High"
+      ]
+     ]
+    },
+    {
+     "k": "smoking",
+     "t": "yesno",
+     "ar": "مدخن",
+     "en": "Smoker",
+     "r": true
+    },
+    {
+     "k": "graft",
+     "t": "choice",
+     "ar": "الحاجة إلى تطعيم",
+     "en": "Need for grafting",
+     "o": [
+      [
+       "لا",
+       "No"
+      ],
+      [
+       "عظم",
+       "Bone"
+      ],
+      [
+       "رفع جيب",
+       "Sinus lift"
+      ],
+      [
+       "نسيج رخو",
+       "Soft tissue"
+      ]
+     ]
+    },
+    {
+     "k": "other",
+     "t": "text",
+     "ar": "ملاحظات أخرى",
+     "en": "Other findings"
+    }
+   ]
+  },
+  {
+   "id": "pedo",
+   "specialty": "pedo",
+   "ar": "فحص أسنان الأطفال",
+   "en": "Pediatric examination",
+   "f": [
+    {
+     "k": "complaint",
+     "t": "text",
+     "ar": "الشكوى الرئيسية",
+     "en": "Chief complaint",
+     "r": true
+    },
+    {
+     "k": "behaviour",
+     "t": "choice",
+     "ar": "تعاون الطفل",
+     "en": "Cooperation",
+     "o": [
+      [
+       "متعاون",
+       "Cooperative"
+      ],
+      [
+       "متردد",
+       "Hesitant"
+      ],
+      [
+       "غير متعاون",
+       "Uncooperative"
+      ]
+     ],
+     "r": true
+    },
+    {
+     "k": "dentition",
+     "t": "choice",
+     "ar": "مرحلة الإسنان",
+     "en": "Dentition",
+     "o": [
+      [
+       "لبنية",
+       "Primary"
+      ],
+      [
+       "مختلطة",
+       "Mixed"
+      ],
+      [
+       "دائمة",
+       "Permanent"
+      ]
+     ],
+     "r": true
+    },
+    {
+     "k": "habits",
+     "t": "multi",
+     "ar": "عادات فموية",
+     "en": "Oral habits",
+     "o": [
+      [
+       "لا يوجد",
+       "None"
+      ],
+      [
+       "مص الإبهام",
+       "Thumb sucking"
+      ],
+      [
+       "تنفس فموي",
+       "Mouth breathing"
+      ],
+      [
+       "دفع اللسان",
+       "Tongue thrust"
+      ]
+     ]
+    },
+    {
+     "k": "sugar",
+     "t": "choice",
+     "ar": "السكريات بين الوجبات",
+     "en": "Sugar between meals",
+     "o": [
+      [
+       "نادرًا",
+       "Rarely"
+      ],
+      [
+       "أحيانًا",
+       "Sometimes"
+      ],
+      [
+       "يوميًا",
+       "Daily"
+      ]
+     ]
+    },
+    {
+     "k": "brushing",
+     "t": "choice",
+     "ar": "تفريش الأسنان",
+     "en": "Brushing",
+     "o": [
+      [
+       "مرتان يوميًا",
+       "Twice a day"
+      ],
+      [
+       "مرة يوميًا",
+       "Once a day"
+      ],
+      [
+       "غير منتظم",
+       "Irregular"
+      ]
+     ]
+    },
+    {
+     "k": "other",
+     "t": "text",
+     "ar": "ملاحظات أخرى",
+     "en": "Other findings"
+    }
+   ]
+  },
+  {
+   "id": "oralmed",
+   "specialty": "oralmed",
+   "ar": "فحص طب الفم",
+   "en": "Oral medicine examination",
+   "f": [
+    {
+     "k": "complaint",
+     "t": "text",
+     "ar": "الشكوى الرئيسية",
+     "en": "Chief complaint",
+     "r": true
+    },
+    {
+     "k": "site",
+     "t": "text",
+     "ar": "موقع الآفة",
+     "en": "Lesion site",
+     "r": true
+    },
+    {
+     "k": "size",
+     "t": "number",
+     "ar": "أكبر قطر",
+     "en": "Greatest diameter",
+     "unit": "mm",
+     "r": true
+    },
+    {
+     "k": "type",
+     "t": "choice",
+     "ar": "نوع الآفة",
+     "en": "Lesion type",
+     "o": [
+      [
+       "تقرح",
+       "Ulcer"
+      ],
+      [
+       "بيضاء",
+       "White"
+      ],
+      [
+       "حمراء",
+       "Red"
+      ],
+      [
+       "مختلطة",
+       "Mixed"
+      ],
+      [
+       "كتلة",
+       "Mass"
+      ],
+      [
+       "حويصلات",
+       "Vesicles"
+      ]
+     ]
+    },
+    {
+     "k": "border",
+     "t": "choice",
+     "ar": "الحدود",
+     "en": "Border",
+     "o": [
+      [
+       "منتظمة",
+       "Regular"
+      ],
+      [
+       "غير منتظمة",
+       "Irregular"
+      ]
+     ]
+    },
+    {
+     "k": "texture",
+     "t": "choice",
+     "ar": "القوام",
+     "en": "Consistency",
+     "o": [
+      [
+       "لين",
+       "Soft"
+      ],
+      [
+       "متماسك",
+       "Firm"
+      ],
+      [
+       "متصلب",
+       "Indurated"
+      ]
+     ]
+    },
+    {
+     "k": "weeks",
+     "t": "number",
+     "ar": "المدة بالأسابيع",
+     "en": "Duration in weeks"
+    },
+    {
+     "k": "radiology",
+     "t": "text",
+     "ar": "وصف الأشعة",
+     "en": "Radiographic description"
+    },
+    {
+     "k": "other",
+     "t": "text",
+     "ar": "ملاحظات أخرى",
+     "en": "Other findings"
+    }
+   ]
+  }
+ ]
+}

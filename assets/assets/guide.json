@@ -1,0 +1,38 @@
+[
+ {"id":"start","icon":"start","ar":"البداية","en":"Getting started","steps":[
+  ["من صفحة المرضى اضغط + واكتب اسم المريض. يُحفظ كل ما تكتبه وحده، فلا يوجد زر حفظ.","On the Patients page tap + and type the patient's name. Everything is saved as you type; there is no save button."],
+  ["من ملف المريض اضغط «حالة جديدة». لكل مريض أي عدد من الحالات.","In the patient's file tap “New case”. A patient can have any number of cases."],
+  ["داخل الحالة تجد الفحص ومخطط الأسنان والتشخيص والخطة والزيارات والصور والتقارير.","Inside the case are examinations, tooth chart, diagnosis, plan, visits, photos and reports."],
+  ["اكتب أي كلمة في البحث: الاسم أو الهاتف أو رقم الملف أو نص داخل الحالة.","Search for any word: a name, phone, file number or text inside a case."]]},
+ {"id":"backup","icon":"shield","ar":"حماية بياناتك","en":"Protecting your data","steps":[
+  ["بياناتك على هاتفك وحده. إذا ضاع دون نسخة احتياطية ضاعت معه.","Your data is only on your phone. If the phone is lost without a backup, so is the data."],
+  ["من الإعدادات ← النسخ الاحتياطي أنشئ كلمات الاسترداد، واكتب الكلمات الأربع والعشرين على ورقة بعيدًا عن الهاتف.","Under Settings → Backup create the recovery words and write all 24 on paper, away from the phone."],
+  ["اضغط «إنشاء نسخة الآن» كل أسبوع، واحفظ الملف خارج الهاتف. الملف مشفر.","Tap “Back up now” every week and keep the file outside the phone. The file is encrypted."],
+  ["فقدان الهاتف والكلمات معًا يعني أن أحدًا لا يستطيع استعادة البيانات، ولا حتى المطوّر.","If both the phone and the words are lost, nobody can recover the data, not even the developer."]]},
+ {"id":"restore","icon":"restore","ar":"الاستعادة على هاتف جديد خطوة بخطوة","en":"Restoring on a new phone, step by step","steps":[
+  ["إذا كان الهاتف القديم معك: افتح عليه الإعدادات ← نقل واستيراد ← نقل إلى هاتف جديد.","If you still have the old phone: open Settings → Move and import → Move to a new phone on it."],
+  ["على الجديد اختر «لدي بيانات سابقة» ثم «من هاتفي القديم»، وامسح الرمز وقارن الرقم.","On the new one choose “I have earlier data”, then “From my old phone”; scan the code and compare the number."],
+  ["إذا ضاع القديم: اختر «من ملف نسخة احتياطية» وافتح الملف واكتب كلمات الاسترداد.","If the old phone is lost: choose “From a backup file”, open the file and type the recovery words."],
+  ["راجع المرضى والحالات ثم أكّد. تبقى بيانات الهاتف السابقة محفوظة حتى تؤكد.","Look through patients and cases, then confirm. Data that was on the phone is kept until you do."]]},
+ {"id":"photos","icon":"camera","ar":"الصور","en":"Photos","steps":[
+  ["من الحالة ← الصور والمرفقات ← تصوير. يظهر إطار يساعدك على الزاوية نفسها كل مرة.","In the case open Photos and files → Camera. A guide helps you keep the same angle each time."],
+  ["بعد الالتقاط ينبهك التطبيق إذا كانت الصورة غير واضحة أو مظلمة، والقرار لك.","After each shot the app tells you if it is blurred or dark. The decision is yours."],
+  ["القص والأسهم والرموز لا تغيّر الأصل أبدًا.","Cropping, arrows and marks never change the original."],
+  ["الصور مشفرة داخل التطبيق ولا تظهر في معرض الهاتف.","Photos are encrypted inside the app and do not appear in the phone's gallery."]]},
+ {"id":"reports","icon":"report","ar":"التقارير","en":"Reports","steps":[
+  ["من الحالة ← التقارير أنشئ تقريرًا واختر القالب واللغة والأقسام.","In the case open Reports, make a new one and choose template, language and sections."],
+  ["راجع النواقص التي يعرضها التطبيق، ثم اعتمده. التقرير المعتمد لا يتغير، ويمكنك إصدار نسخة جديدة منه.","Check what the app says is missing, then approve. An approved report never changes; you can issue a new version."],
+  ["صدّره PDF أو Word. الملاحظات الداخلية لا تدخل التقرير إلا إذا اخترت ذلك.","Export it as PDF or Word. Internal notes stay out unless you include them."]]},
+ {"id":"day","icon":"calendar","ar":"المواعيد والتذكيرات","en":"Appointments and reminders","steps":[
+  ["من صفحة اليوم اضغط + ثم موعد. ينبهك التطبيق عند التعارض ولا يمنعك.","On the Today page tap +, then Appointment. The app warns about clashes but does not stop you."],
+  ["يصلك إشعار قبل الموعد. اختر من الإعدادات ← تفاصيل الإشعارات ما يظهر فيه.","A notification comes before the appointment. Under Settings → Notification details choose what it shows."],
+  ["قد يؤخر أندرويد الإشعار بضع دقائق لتوفير البطارية.","Android may delay it by a few minutes to save battery."]]},
+ {"id":"mistakes","icon":"undo","ar":"التراجع عن الأخطاء","en":"Undoing mistakes","steps":[
+  ["المحذوف يبقى 30 يومًا في الإعدادات ← سلة المحذوفات.","Deleted items stay for 30 days under Settings → Trash."],
+  ["من خيارات أي سجل افتح «السجل» لترى كل تعديل وترجع إلى نسخة سابقة.","Open “History” in the options of any record to see each change and go back to an earlier version."],
+  ["بعد استيراد ملف Excel يمكنك التراجع عن الدفعة كلها من «نقل واستيراد».","After importing an Excel file you can undo the whole import under “Move and import”."]]},
+ {"id":"privacy","icon":"lock","ar":"القفل والخصوصية","en":"Lock and privacy","steps":[
+  ["من الإعدادات ← قفل التطبيق عيّن كلمة مرور، ثم فعّل البصمة إذا أردت.","Under Settings → App lock set a password, then turn on the fingerprint if you like."],
+  ["إذا نسيت كلمة المرور تفتح التطبيق كلمات الاسترداد.","If you forget the password, the recovery words open the app."],
+  ["ما ترسله أو تحفظه خارج التطبيق، مثل تقرير PDF، لم يعد محميًا به.","Whatever you send or save outside the app, such as a PDF report, is no longer protected by it."]]}
+]

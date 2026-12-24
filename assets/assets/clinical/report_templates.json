@@ -1,0 +1,419 @@
+{
+ "version": 2,
+ "reviewed": false,
+ "short": [
+  "patient",
+  "summary",
+  "diagnoses",
+  "procedures",
+  "photos",
+  "outcome",
+  "recommendations",
+  "signature"
+ ],
+ "templates": [
+  {
+   "id": "general",
+   "sections": [
+    "patient",
+    "alert",
+    "summary",
+    "medical",
+    "diagnoses",
+    "exams",
+    "teeth",
+    "plan",
+    "procedures",
+    "medicines",
+    "visits",
+    "photos",
+    "outcome",
+    "notes",
+    "recommendations",
+    "signature"
+   ],
+   "need": [
+    "diagnoses",
+    "procedures"
+   ],
+   "photos": []
+  },
+  {
+   "id": "restorative",
+   "sections": [
+    "patient",
+    "alert",
+    "summary",
+    "medical",
+    "diagnoses",
+    "exams",
+    "teeth",
+    "plan",
+    "procedures",
+    "medicines",
+    "visits",
+    "photos",
+    "outcome",
+    "notes",
+    "recommendations",
+    "signature"
+   ],
+   "need": [
+    "diagnoses",
+    "procedures",
+    "exams"
+   ],
+   "photos": [
+    {
+     "k": "photo",
+     "stage": "before"
+    },
+    {
+     "k": "photo",
+     "stage": "after"
+    }
+   ]
+  },
+  {
+   "id": "endo",
+   "sections": [
+    "patient",
+    "alert",
+    "summary",
+    "medical",
+    "diagnoses",
+    "exams",
+    "teeth",
+    "plan",
+    "procedures",
+    "medicines",
+    "visits",
+    "photos",
+    "outcome",
+    "notes",
+    "recommendations",
+    "signature"
+   ],
+   "need": [
+    "diagnoses",
+    "procedures",
+    "exams"
+   ],
+   "photos": [
+    {
+     "k": "xray",
+     "stage": "before"
+    },
+    {
+     "k": "xray",
+     "stage": "after"
+    }
+   ]
+  },
+  {
+   "id": "perio",
+   "sections": [
+    "patient",
+    "alert",
+    "summary",
+    "medical",
+    "diagnoses",
+    "exams",
+    "teeth",
+    "plan",
+    "procedures",
+    "medicines",
+    "visits",
+    "photos",
+    "outcome",
+    "notes",
+    "recommendations",
+    "signature"
+   ],
+   "need": [
+    "diagnoses",
+    "procedures",
+    "exams"
+   ],
+   "photos": [
+    {
+     "k": "photo",
+     "stage": "before"
+    },
+    {
+     "k": "xray",
+     "stage": "before"
+    },
+    {
+     "k": "photo",
+     "stage": "after"
+    }
+   ]
+  },
+  {
+   "id": "prostho",
+   "sections": [
+    "patient",
+    "alert",
+    "summary",
+    "medical",
+    "diagnoses",
+    "exams",
+    "teeth",
+    "plan",
+    "procedures",
+    "medicines",
+    "visits",
+    "photos",
+    "outcome",
+    "notes",
+    "recommendations",
+    "signature"
+   ],
+   "need": [
+    "diagnoses",
+    "procedures",
+    "exams"
+   ],
+   "photos": [
+    {
+     "k": "photo",
+     "stage": "before"
+    },
+    {
+     "k": "photo",
+     "stage": "after"
+    }
+   ]
+  },
+  {
+   "id": "ortho",
+   "sections": [
+    "patient",
+    "alert",
+    "summary",
+    "photos",
+    "medical",
+    "diagnoses",
+    "exams",
+    "teeth",
+    "plan",
+    "procedures",
+    "medicines",
+    "visits",
+    "outcome",
+    "notes",
+    "recommendations",
+    "signature"
+   ],
+   "need": [
+    "diagnoses",
+    "procedures",
+    "exams"
+   ],
+   "photos": [
+    {
+     "k": "photo",
+     "stage": "before",
+     "shot": "frontal"
+    },
+    {
+     "k": "photo",
+     "stage": "before",
+     "shot": "right"
+    },
+    {
+     "k": "photo",
+     "stage": "before",
+     "shot": "left"
+    },
+    {
+     "k": "photo",
+     "stage": "before",
+     "shot": "upper"
+    },
+    {
+     "k": "photo",
+     "stage": "before",
+     "shot": "lower"
+    },
+    {
+     "k": "photo",
+     "stage": "before",
+     "shot": "face"
+    },
+    {
+     "k": "photo",
+     "stage": "before",
+     "shot": "profile"
+    },
+    {
+     "k": "photo",
+     "stage": "after",
+     "shot": "frontal"
+    },
+    {
+     "k": "photo",
+     "stage": "after",
+     "shot": "right"
+    },
+    {
+     "k": "photo",
+     "stage": "after",
+     "shot": "left"
+    },
+    {
+     "k": "photo",
+     "stage": "after",
+     "shot": "upper"
+    },
+    {
+     "k": "photo",
+     "stage": "after",
+     "shot": "lower"
+    },
+    {
+     "k": "photo",
+     "stage": "after",
+     "shot": "face"
+    },
+    {
+     "k": "photo",
+     "stage": "after",
+     "shot": "profile"
+    }
+   ]
+  },
+  {
+   "id": "surgery",
+   "sections": [
+    "patient",
+    "alert",
+    "summary",
+    "medical",
+    "diagnoses",
+    "exams",
+    "teeth",
+    "plan",
+    "procedures",
+    "medicines",
+    "visits",
+    "photos",
+    "outcome",
+    "notes",
+    "recommendations",
+    "signature"
+   ],
+   "need": [
+    "diagnoses",
+    "procedures",
+    "exams"
+   ],
+   "photos": [
+    {
+     "k": "xray",
+     "stage": "before"
+    }
+   ]
+  },
+  {
+   "id": "implant",
+   "sections": [
+    "patient",
+    "alert",
+    "summary",
+    "medical",
+    "diagnoses",
+    "exams",
+    "teeth",
+    "plan",
+    "procedures",
+    "medicines",
+    "visits",
+    "photos",
+    "outcome",
+    "notes",
+    "recommendations",
+    "signature"
+   ],
+   "need": [
+    "diagnoses",
+    "procedures",
+    "exams"
+   ],
+   "photos": [
+    {
+     "k": "xray",
+     "stage": "before"
+    },
+    {
+     "k": "xray",
+     "stage": "after"
+    }
+   ]
+  },
+  {
+   "id": "pedo",
+   "sections": [
+    "patient",
+    "alert",
+    "summary",
+    "medical",
+    "diagnoses",
+    "exams",
+    "teeth",
+    "plan",
+    "procedures",
+    "medicines",
+    "visits",
+    "photos",
+    "outcome",
+    "notes",
+    "recommendations",
+    "signature"
+   ],
+   "need": [
+    "diagnoses",
+    "procedures",
+    "exams"
+   ],
+   "photos": [
+    {
+     "k": "photo",
+     "stage": "before"
+    }
+   ]
+  },
+  {
+   "id": "oralmed",
+   "sections": [
+    "patient",
+    "alert",
+    "summary",
+    "medical",
+    "diagnoses",
+    "exams",
+    "teeth",
+    "plan",
+    "procedures",
+    "medicines",
+    "visits",
+    "photos",
+    "outcome",
+    "notes",
+    "recommendations",
+    "signature"
+   ],
+   "need": [
+    "diagnoses",
+    "exams"
+   ],
+   "photos": [
+    {
+     "k": "photo",
+     "stage": "before"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "version": 1,
+ "reviewed": false,
+ "needsConsent": [
+  {
+   "ar": "قلع",
+   "en": "extraction"
+  },
+  {
+   "ar": "زرع",
+   "en": "implant"
+  },
+  {
+   "ar": "جراح",
+   "en": "surg"
+  },
+  {
+   "ar": "معالجة لبية",
+   "en": "root canal"
+  },
+  {
+   "ar": "تبييض",
+   "en": "whitening"
+  }
+ ],
+ "consents": [
+  {
+   "kind": "treatment",
+   "ar": [
+    "موافقة على العلاج",
+    "شرح لي الطبيب الإجراء المقترح والبدائل المتاحة والنتائج المتوقعة والمخاطر المحتملة، وأتيحت لي فرصة طرح الأسئلة وحصلت على إجابات واضحة.\nأعلم أن النتائج قد تختلف من شخص إلى آخر، وأن بإمكاني التراجع عن موافقتي قبل بدء الإجراء.\nأوافق على إجراء العلاج الموضح أعلاه."
+   ],
+   "en": [
+    "Consent to treatment",
+    "The dentist has explained the proposed procedure, the alternatives, the expected results and the possible risks. I had the opportunity to ask questions and received clear answers.\nI understand that results may differ from person to person and that I may withdraw my consent before the procedure starts.\nI agree to the treatment named above."
+   ]
+  },
+  {
+   "kind": "photos",
+   "ar": [
+    "موافقة على التصوير",
+    "أوافق على التقاط صور وأشعة لأغراض التشخيص والعلاج والمتابعة، وعلى حفظها ضمن ملفي الطبي بسرية.\nلا تُستخدم هذه الصور لأي غرض آخر دون موافقة منفصلة مني."
+   ],
+   "en": [
+    "Consent to photography",
+    "I agree that photographs and radiographs are taken for diagnosis, treatment and follow-up, and kept confidentially in my file.\nThey will not be used for any other purpose without a separate consent from me."
+   ]
+  },
+  {
+   "kind": "teaching",
+   "ar": [
+    "موافقة على النشر التعليمي",
+    "أوافق على استخدام صور حالتي ومعلوماتها لأغراض تعليمية أو علمية، دون ذكر اسمي أو أي بيانات تعرّف بي.\nأعلم أن صور الوجه قد تسمح بالتعرف علي، وأن بإمكاني سحب موافقتي في أي وقت، مع بقاء ما نُشر قبل السحب."
+   ],
+   "en": [
+    "Consent to teaching use",
+    "I agree that photographs and information about my case are used for teaching or scientific purposes, without my name or other identifying details.\nI understand that pictures of my face may allow others to recognize me, and that I may withdraw this consent at any time; what was published before remains published."
+   ]
+  }
+ ],
+ "instructions": [
+  {
+   "ar": [
+    "بعد قلع السن",
+    "عض على الشاش بضغط ثابت حتى يخبرك الطبيب بإزالته.\nلا تتمضمض بقوة ولا تبصق ولا تستخدم الشفاطة في اليوم الأول.\nتناول طعامًا لينًا وباردًا أو فاترًا، وتجنب التدخين.\nاستخدم الأدوية كما وصفها طبيبك فقط.\nراجع العيادة فورًا عند نزف لا يتوقف، أو ألم يزداد بعد أيام، أو تورم شديد، أو حرارة، أو صعوبة في البلع أو التنفس."
+   ],
+   "en": [
+    "After a tooth extraction",
+    "Bite firmly on the gauze until the dentist tells you to remove it.\nDo not rinse hard, spit or use a straw on the first day.\nEat soft, cool or lukewarm food, and do not smoke.\nUse medicines only as prescribed by your dentist.\nContact the clinic at once if bleeding does not stop, pain gets worse after some days, or you have severe swelling, fever, or trouble swallowing or breathing."
+   ]
+  },
+  {
+   "ar": [
+    "بعد المعالجة اللبية",
+    "تجنب المضغ على السن حتى يوضع الترميم النهائي.\nقد تشعر بحساسية خفيفة عند العض لعدة أيام.\nحافظ على موعد الترميم النهائي أو التاج.\nراجع العيادة إذا سقطت الحشوة المؤقتة، أو ازداد الألم، أو ظهر تورم."
+   ],
+   "en": [
+    "After root canal treatment",
+    "Do not chew on the tooth until the final restoration is placed.\nMild tenderness on biting is possible for a few days.\nKeep your appointment for the final filling or crown.\nContact the clinic if the temporary filling falls out, the pain gets worse or swelling appears."
+   ]
+  },
+  {
+   "ar": [
+    "بعد التنظيف وعلاج اللثة",
+    "قد تشعر بحساسية أو نزف خفيف مدة قصيرة.\nواصل تنظيف أسنانك بفرشاة ناعمة وبلطف، ونظف بين الأسنان كما شُرح لك.\nراجع العيادة إذا استمر النزف أو ازداد الألم."
+   ],
+   "en": [
+    "After cleaning and gum treatment",
+    "Slight sensitivity or bleeding is possible for a short time.\nKeep brushing gently with a soft brush and clean between the teeth as shown to you.\nContact the clinic if bleeding continues or the pain gets worse."
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "ar": [
+    "شرح للمريض",
+    "شُرحت الخطة والبدائل والتكلفة الزمنية، وأبدى المريض تفهمه."
+   ],
+   "en": [
+    "Explained to patient",
+    "The plan, the alternatives and the time needed were explained, and the patient understood."
+   ]
+  },
+  {
+   "ar": [
+    "متابعة",
+    "لا شكوى جديدة. الحالة مستقرة. الموعد التالي: "
+   ],
+   "en": [
+    "Follow-up",
+    "No new complaint. Stable. Next appointment: "
+   ]
+  }
+ ]
+}

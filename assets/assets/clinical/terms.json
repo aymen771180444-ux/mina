@@ -1,0 +1,531 @@
+{
+ "reviewed": false,
+ "diagnoses": [
+  {
+   "ar": "نخر سطحي",
+   "en": "Superficial caries",
+   "s": "restorative"
+  },
+  {
+   "ar": "نخر عميق",
+   "en": "Deep caries",
+   "s": "restorative"
+  },
+  {
+   "ar": "نخر ثانوي",
+   "en": "Secondary caries",
+   "s": "restorative"
+  },
+  {
+   "ar": "كسر تاج",
+   "en": "Crown fracture",
+   "s": "restorative"
+  },
+  {
+   "ar": "سحل الأسنان",
+   "en": "Attrition",
+   "s": "restorative"
+  },
+  {
+   "ar": "حساسية العاج",
+   "en": "Dentine hypersensitivity",
+   "s": "restorative"
+  },
+  {
+   "ar": "التهاب لب عكوس",
+   "en": "Reversible pulpitis",
+   "s": "endo"
+  },
+  {
+   "ar": "التهاب لب غير عكوس عرضي",
+   "en": "Symptomatic irreversible pulpitis",
+   "s": "endo"
+  },
+  {
+   "ar": "تموت اللب",
+   "en": "Pulp necrosis",
+   "s": "endo"
+  },
+  {
+   "ar": "سن معالج لبيًا سابقًا",
+   "en": "Previously treated tooth",
+   "s": "endo"
+  },
+  {
+   "ar": "التهاب حول ذروي عرضي",
+   "en": "Symptomatic apical periodontitis",
+   "s": "endo"
+  },
+  {
+   "ar": "التهاب حول ذروي لاعرضي",
+   "en": "Asymptomatic apical periodontitis",
+   "s": "endo"
+  },
+  {
+   "ar": "خراج ذروي حاد",
+   "en": "Acute apical abscess",
+   "s": "endo"
+  },
+  {
+   "ar": "خراج ذروي مزمن",
+   "en": "Chronic apical abscess",
+   "s": "endo"
+  },
+  {
+   "ar": "التهاب لثة",
+   "en": "Gingivitis",
+   "s": "perio"
+  },
+  {
+   "ar": "التهاب نسج داعمة",
+   "en": "Periodontitis",
+   "s": "perio"
+  },
+  {
+   "ar": "انحسار لثوي",
+   "en": "Gingival recession",
+   "s": "perio"
+  },
+  {
+   "ar": "تضخم لثوي",
+   "en": "Gingival enlargement",
+   "s": "perio"
+  },
+  {
+   "ar": "فقد أسنان جزئي",
+   "en": "Partial edentulism",
+   "s": "prostho"
+  },
+  {
+   "ar": "فقد أسنان كامل",
+   "en": "Complete edentulism",
+   "s": "prostho"
+  },
+  {
+   "ar": "تركيبة فاشلة",
+   "en": "Failed prosthesis",
+   "s": "prostho"
+  },
+  {
+   "ar": "سوء إطباق صنف أول",
+   "en": "Class I malocclusion",
+   "s": "ortho"
+  },
+  {
+   "ar": "سوء إطباق صنف ثانٍ",
+   "en": "Class II malocclusion",
+   "s": "ortho"
+  },
+  {
+   "ar": "سوء إطباق صنف ثالث",
+   "en": "Class III malocclusion",
+   "s": "ortho"
+  },
+  {
+   "ar": "ازدحام أسنان",
+   "en": "Dental crowding",
+   "s": "ortho"
+  },
+  {
+   "ar": "عضة مفتوحة",
+   "en": "Open bite",
+   "s": "ortho"
+  },
+  {
+   "ar": "عضة عميقة",
+   "en": "Deep bite",
+   "s": "ortho"
+  },
+  {
+   "ar": "سن منطمر",
+   "en": "Impacted tooth",
+   "s": "surgery"
+  },
+  {
+   "ar": "التهاب ما حول التاج",
+   "en": "Pericoronitis",
+   "s": "surgery"
+  },
+  {
+   "ar": "جذور متبقية",
+   "en": "Retained roots",
+   "s": "surgery"
+  },
+  {
+   "ar": "كيس فكي",
+   "en": "Jaw cyst",
+   "s": "surgery"
+  },
+  {
+   "ar": "التهاب حول الزرعة",
+   "en": "Peri-implantitis",
+   "s": "implant"
+  },
+  {
+   "ar": "التهاب المخاطية حول الزرعة",
+   "en": "Peri-implant mucositis",
+   "s": "implant"
+  },
+  {
+   "ar": "نخر الطفولة المبكر",
+   "en": "Early childhood caries",
+   "s": "pedo"
+  },
+  {
+   "ar": "نقص تمعدن الأرحاء والقواطع",
+   "en": "Molar incisor hypomineralisation",
+   "s": "pedo"
+  },
+  {
+   "ar": "قلاع متكرر",
+   "en": "Recurrent aphthous ulcers",
+   "s": "oralmed"
+  },
+  {
+   "ar": "حزاز مسطح فموي",
+   "en": "Oral lichen planus",
+   "s": "oralmed"
+  },
+  {
+   "ar": "داء المبيضات الفموي",
+   "en": "Oral candidiasis",
+   "s": "oralmed"
+  },
+  {
+   "ar": "طلاوة",
+   "en": "Leukoplakia",
+   "s": "oralmed"
+  }
+ ],
+ "procedures": [
+  {
+   "ar": "فحص واستشارة",
+   "en": "Examination and consultation",
+   "s": "general"
+  },
+  {
+   "ar": "تقليح وتلميع",
+   "en": "Scaling and polishing",
+   "s": "general"
+  },
+  {
+   "ar": "تطبيق فلورايد",
+   "en": "Fluoride application",
+   "s": "general"
+  },
+  {
+   "ar": "صورة ذروية",
+   "en": "Periapical radiograph",
+   "s": "general"
+  },
+  {
+   "ar": "صورة بانورامية",
+   "en": "Panoramic radiograph",
+   "s": "general"
+  },
+  {
+   "ar": "حشوة مركّبة",
+   "en": "Composite restoration",
+   "s": "restorative"
+  },
+  {
+   "ar": "حشوة مؤقتة",
+   "en": "Temporary restoration",
+   "s": "restorative"
+  },
+  {
+   "ar": "قشرة خزفية",
+   "en": "Ceramic veneer",
+   "s": "restorative"
+  },
+  {
+   "ar": "تبييض الأسنان",
+   "en": "Tooth whitening",
+   "s": "restorative"
+  },
+  {
+   "ar": "ترميم وتد ولب",
+   "en": "Post and core",
+   "s": "restorative"
+  },
+  {
+   "ar": "معالجة لبية",
+   "en": "Root canal treatment",
+   "s": "endo"
+  },
+  {
+   "ar": "إعادة معالجة لبية",
+   "en": "Root canal retreatment",
+   "s": "endo"
+  },
+  {
+   "ar": "تغطية لبية مباشرة",
+   "en": "Direct pulp capping",
+   "s": "endo"
+  },
+  {
+   "ar": "تنظيف وتشكيل الأقنية",
+   "en": "Cleaning and shaping",
+   "s": "endo"
+  },
+  {
+   "ar": "حشو الأقنية",
+   "en": "Obturation",
+   "s": "endo"
+  },
+  {
+   "ar": "تقليح تحت لثوي",
+   "en": "Subgingival debridement",
+   "s": "perio"
+  },
+  {
+   "ar": "جراحة شريحة لثوية",
+   "en": "Periodontal flap surgery",
+   "s": "perio"
+  },
+  {
+   "ar": "تطعيم لثوي",
+   "en": "Gingival graft",
+   "s": "perio"
+  },
+  {
+   "ar": "قطع لثة",
+   "en": "Gingivectomy",
+   "s": "perio"
+  },
+  {
+   "ar": "تاج خزفي",
+   "en": "Ceramic crown",
+   "s": "prostho"
+  },
+  {
+   "ar": "تاج زيركونيا",
+   "en": "Zirconia crown",
+   "s": "prostho"
+  },
+  {
+   "ar": "جسر ثابت",
+   "en": "Fixed bridge",
+   "s": "prostho"
+  },
+  {
+   "ar": "طقم جزئي",
+   "en": "Partial denture",
+   "s": "prostho"
+  },
+  {
+   "ar": "طقم كامل",
+   "en": "Complete denture",
+   "s": "prostho"
+  },
+  {
+   "ar": "أخذ طبعة",
+   "en": "Impression",
+   "s": "prostho"
+  },
+  {
+   "ar": "لصق حاصرات",
+   "en": "Bracket bonding",
+   "s": "ortho"
+  },
+  {
+   "ar": "تبديل سلك",
+   "en": "Archwire change",
+   "s": "ortho"
+  },
+  {
+   "ar": "إزالة الجهاز",
+   "en": "Debonding",
+   "s": "ortho"
+  },
+  {
+   "ar": "مثبت",
+   "en": "Retainer",
+   "s": "ortho"
+  },
+  {
+   "ar": "قلع بسيط",
+   "en": "Simple extraction",
+   "s": "surgery"
+  },
+  {
+   "ar": "قلع جراحي",
+   "en": "Surgical extraction",
+   "s": "surgery"
+  },
+  {
+   "ar": "قلع سن منطمر",
+   "en": "Impacted tooth removal",
+   "s": "surgery"
+  },
+  {
+   "ar": "فتح خراج وتصريفه",
+   "en": "Incision and drainage",
+   "s": "surgery"
+  },
+  {
+   "ar": "إزالة خيوط",
+   "en": "Suture removal",
+   "s": "surgery"
+  },
+  {
+   "ar": "زرع سني",
+   "en": "Implant placement",
+   "s": "implant"
+  },
+  {
+   "ar": "كشف الزرعة",
+   "en": "Implant uncovering",
+   "s": "implant"
+  },
+  {
+   "ar": "تطعيم عظمي",
+   "en": "Bone graft",
+   "s": "implant"
+  },
+  {
+   "ar": "رفع جيب فكي",
+   "en": "Sinus lift",
+   "s": "implant"
+  },
+  {
+   "ar": "بتر لب",
+   "en": "Pulpotomy",
+   "s": "pedo"
+  },
+  {
+   "ar": "تاج ستانلس",
+   "en": "Stainless steel crown",
+   "s": "pedo"
+  },
+  {
+   "ar": "سد شقوق",
+   "en": "Fissure sealant",
+   "s": "pedo"
+  },
+  {
+   "ar": "حافظ مسافة",
+   "en": "Space maintainer",
+   "s": "pedo"
+  },
+  {
+   "ar": "خزعة",
+   "en": "Biopsy",
+   "s": "oralmed"
+  }
+ ],
+ "medical": {
+  "condition": [
+   {
+    "ar": "ارتفاع ضغط الدم",
+    "en": "Hypertension"
+   },
+   {
+    "ar": "السكري",
+    "en": "Diabetes"
+   },
+   {
+    "ar": "مرض قلبي",
+    "en": "Heart disease"
+   },
+   {
+    "ar": "ربو",
+    "en": "Asthma"
+   },
+   {
+    "ar": "التهاب كبد",
+    "en": "Hepatitis"
+   },
+   {
+    "ar": "مرض كلوي",
+    "en": "Kidney disease"
+   },
+   {
+    "ar": "صرع",
+    "en": "Epilepsy"
+   },
+   {
+    "ar": "اضطراب نزف",
+    "en": "Bleeding disorder"
+   },
+   {
+    "ar": "فقر دم",
+    "en": "Anaemia"
+   },
+   {
+    "ar": "حمل",
+    "en": "Pregnancy"
+   }
+  ],
+  "allergy": [
+   {
+    "ar": "بنسلين",
+    "en": "Penicillin"
+   },
+   {
+    "ar": "أسبرين",
+    "en": "Aspirin"
+   },
+   {
+    "ar": "مخدر موضعي",
+    "en": "Local anaesthetic"
+   },
+   {
+    "ar": "لاتكس",
+    "en": "Latex"
+   },
+   {
+    "ar": "سلفا",
+    "en": "Sulfa drugs"
+   },
+   {
+    "ar": "يود",
+    "en": "Iodine"
+   }
+  ],
+  "medication": [
+   {
+    "ar": "مميع دم",
+    "en": "Anticoagulant"
+   },
+   {
+    "ar": "أسبرين",
+    "en": "Aspirin"
+   },
+   {
+    "ar": "دواء ضغط",
+    "en": "Blood pressure medicine"
+   },
+   {
+    "ar": "دواء سكري",
+    "en": "Diabetes medicine"
+   },
+   {
+    "ar": "كورتيزون",
+    "en": "Corticosteroid"
+   },
+   {
+    "ar": "بايفوسفونات",
+    "en": "Bisphosphonate"
+   }
+  ],
+  "surgery": [
+   {
+    "ar": "جراحة قلب",
+    "en": "Heart surgery"
+   },
+   {
+    "ar": "صمام صناعي",
+    "en": "Prosthetic valve"
+   },
+   {
+    "ar": "مفصل صناعي",
+    "en": "Prosthetic joint"
+   },
+   {
+    "ar": "جراحة فكية",
+    "en": "Jaw surgery"
+   }
+  ]
+ }
+}
